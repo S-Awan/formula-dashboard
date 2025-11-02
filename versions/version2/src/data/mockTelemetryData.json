@@ -1,0 +1,13 @@
+[
+  { "time": 0, "speed": 0, "gForce": 0.5, "voltage": 12.8 },
+  { "time": 1, "speed": 10, "gForce": 0.8, "voltage": 12.7 },
+  { "time": 2, "speed": 20, "gForce": 1.2, "voltage": 12.7 },
+  { "time": 3, "speed": 30, "gForce": 1.5, "voltage": 12.6 },
+  { "time": 4, "speed": 45, "gForce": 0.9, "voltage": 12.5 },
+  { "time": 5, "speed": 50, "gForce": 0.7, "voltage": 12.5 },
+  { "time": 6, "speed": 60, "gForce": 1.1, "voltage": 12.4 },
+  { "time": 7, "speed": 75, "gForce": 1.8, "voltage": 12.3 },
+  { "time": 8, "speed": 80, "gForce": 1.0, "voltage": 12.2 },
+  { "time": 9, "speed": 70, "gForce": -0.5, "voltage": 12.3 },
+  { "time": 10, "speed": 60, "gForce": -1.0, "voltage": 12.4 }
+]
